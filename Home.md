@@ -12,4 +12,5 @@ lua_schema provides tools and class libraries to achieve XSD schema processing a
 	* Parse an XML as per XSD schema to generate a lua table (object)
 	* Parse a JSON string as per XSD schema to generate a lua table (object)
 
-[evlua](https://github.com/Tekenlight/.github/wiki/evlua)
+---
+[../evlua](https://github.com/Tekenlight/.github/wiki/evlua)

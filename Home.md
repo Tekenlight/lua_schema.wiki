@@ -16,4 +16,36 @@ Usage: gxsd  all/<xsd_file_name> [ -b 1/0 ] [ -d <output_directory> ]
 	* Validate if a given lua table (object) is correct vis-a-vis the XSD rules
 	* Parse an XML as per XSD schema to generate a lua table (object)
 	* Parse a JSON string as per XSD schema to generate a lua table (object)
+  
+
+## Initialization
+```
+local schema_processor = require("schema_processor");
+local message_handler = schema_processor:get_message_handler("<element name>" [, "<namespace>"]);
+```
+
+## Deserialize
+```
+--[[
+If ther is any errro lua_obj will be returned as nil and the err_msg will have the description of error
+]]
+
+local lua_obj, err_msg = message_handler:from_xml(xml_string);
+local lua_obj, err_msg = message_handler:from_json(json_string);
+```
+
+## Serialize
+```
+--[[
+If ther is any errro lua_obj will be returned as nil and the err_msg will have the description of error
+]]
+
+local xml_string, err_msg = message_handler:to_xml(lua_obj);
+local json_string, err_msg = message_handler:to_json(lua_obj);
+```
+
+## Validate
+```
+local valid, err_msg = message_handler:validate(lua_obj);
+```
 

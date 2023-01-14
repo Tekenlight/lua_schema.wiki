@@ -19,6 +19,8 @@ Usage: gxsd  all/<xsd_file_name> [ -b 1/0 ] [ -d <output_directory> ]
   
 
 ## Initialization
+
+namespace is required in case of such element declarations which have namespace mentioned in the XSD file
 ```
 local schema_processor = require("schema_processor");
 local message_handler = schema_processor:get_message_handler("<element name>" [, "<namespace>"]);

@@ -8,6 +8,8 @@ lua_schema provides tools and class libraries to achieve XSD schema processing a
 	* From the xsd file by dynamically generating the handler code
 ```
 Usage: gxsd  all/<xsd_file_name> [ -b 1/0 ] [ -d <output_directory> ]
+       -b : optional,  build mode or local mode
+	   -d : optional, output directory to which the generated lua module should be written
 ```
   
 * Message handler: A generated class from element declaration. Message handler provides features for handling of XML and JSON files.
@@ -20,6 +22,7 @@ Usage: gxsd  all/<xsd_file_name> [ -b 1/0 ] [ -d <output_directory> ]
 
 ## Initialization
 
+Once gxsd is run on the xsd files, the generated lua modules should be deployed in an approriate direcoty  mentioned in LUA_PATH environmental variable.  
 namespace is required in case of such element declarations which have namespace mentioned in the XSD file
 ```
 local schema_processor = require("schema_processor");

@@ -9,7 +9,7 @@ lua_schema provides tools and class libraries to achieve XSD schema processing a
 ```
 Usage: gxsd  all/<xsd_file_name> [ -b 1/0 ] [ -d <output_directory> ]
        -b : optional,  build mode or local mode
-	   -d : optional, output directory to which the generated lua module should be written
+       -d : optional, output directory to which the generated lua module should be written
 ```
   
 * Message handler: A generated class from element declaration. Message handler provides features for handling of XML and JSON files.
